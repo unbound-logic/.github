@@ -1,6 +1,6 @@
 # `unbound-logic` Charter
 
-**Status:** draft v0.1 (2026-11-26), `Exploratory` until the maintainer ratifies it through a design-review entry. Each principle cites the ratified decisions it was drawn from and states when it should be reopened.
+**Status:** v0.1, `Decided` by the maintainer on 2026-11-26 (design-review entry [`org-charter`][d]). Each principle cites the ratified decisions it was drawn from and states when it should be reopened.
 
 ## Purpose
 

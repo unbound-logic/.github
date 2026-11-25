@@ -8,4 +8,4 @@
 
 ## Charter
 
-The design principles shared across the organization are recorded in the [charter](https://github.com/unbound-logic/.github/blob/main/CHARTER.md), currently a draft awaiting ratification.
+The design principles shared across the organization are recorded in the [charter](https://github.com/unbound-logic/.github/blob/main/CHARTER.md), ratified on 2026-11-26.
